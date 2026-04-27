@@ -70,3 +70,7 @@ Want to do a little extra? Add a helpful Git tip or common error solution below!
 
 ### Common Git Errors and Solutions
 - *Add a common error and its solution here!*
+{
+  "quote": "Talk is cheap. Show me the code.",
+  "author": "Linus Torvalds"
+}
